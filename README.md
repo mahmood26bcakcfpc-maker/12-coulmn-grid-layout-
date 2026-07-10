@@ -1,2 +1,2 @@
-# 12-coulmn-grid-layout-
-12 coulmn grid layout to use upload a personal  details
+prototype
+https://www.figma.com/community/file/1657302044766738175
